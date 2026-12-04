@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Structa — L'intelligence artificielle au service du BTP</title>
+  <meta name="description" content="Structa conçoit des outils d'IA pour le BTP : métrés automatiques, suivi de chantier par vision, planification prédictive et maîtrise des coûts.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- SVG sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-chev" viewBox="0 0 16 16"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 16 16"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 16 16"><path d="M8 1.5 2.5 3.5v4c0 3.3 2.3 5.9 5.5 7 3.2-1.1 5.5-3.7 5.5-7v-4L8 1.5Z" fill="none" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 16 16"><path d="M9 1.5 3 9h4.5L7 14.5 13 7H8.5L9 1.5Z" fill="none" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+  <symbol id="i-crane" viewBox="0 0 24 24"><path d="M6 22V3m0 0h14M6 3 2 7m4-4 4 4M18 3v6m-2 0h4v3h-4zM3 22h8M6 8h4M6 13h4M6 18h4" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<div class="progress" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"></div>
+
+<!-- ============================== NAV ============================== -->
+<header class="nav">
+  <div class="container">
+    <a href="#" class="logo" aria-label="Structa, accueil">
+      <svg class="logo-mark" viewBox="0 0 28 28" fill="none">
+        <rect class="lm-a" x="3" y="6" width="6" height="19" rx="1" fill="#533afd"/>
+        <rect class="lm-b" x="11" y="12" width="6" height="13" rx="1" fill="#7389ff"/>
+        <rect x="19" y="3" width="6" height="22" rx="1" fill="#061b31"/>
+      </svg>
+      Structa
+    </a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#plateforme">Plateforme</a></li>
+        <li><a href="#methode">Méthode</a></li>
+        <li><a href="#jumeau">Jumeau numérique</a></li>
+        <li><a href="#cas">Cas d'usage</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a href="#" class="btn btn-ghost magnetic">Se connecter</a>
+      <a href="#contact" class="btn btn-primary magnetic">Demander une démo <svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ============================== HERO ============================== -->
+<section class="hero">
+  <div class="hero-mesh" aria-hidden="true"></div>
+  <canvas class="hero-canvas" aria-hidden="true"></canvas>
+  <div class="hero-fade" aria-hidden="true"></div>
+
+  <div class="container hero-grid">
+    <div>
+      <a href="#plateforme" class="pill reveal">
+        <span class="pill-tag">Nouveau</span>
+        Structa Vision 2.0 — suivi de chantier par drone
+        <svg class="chev" width="12" height="12"><use href="#i-chev"/></svg>
+      </a>
+
+      <h1 class="display split" data-split>
+        L'IA qui <span class="shimmer">bâtit</span> plus vite, plus juste, plus sûr.
+      </h1>
+
+      <p class="lead reveal" style="--d:500ms">
+        Des métrés aux plannings, Structa transforme vos plans, photos et données de chantier en décisions fiables — pour livrer à l'heure, sans dépasser le budget.
+      </p>
+
+      <div class="btn-row reveal" style="--d:650ms">
+        <a href="#contact" class="btn btn-primary magnetic">Démarrer un projet pilote <svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></a>
+        <a href="#methode" class="btn btn-ghost magnetic">
+          <svg width="16" height="16" stroke="currentColor"><use href="#i-crane"/></svg>
+          Voir la plateforme
+        </a>
+      </div>
+
+      <div class="hero-meta reveal" style="--d:800ms">
+        <span><svg><use href="#i-shield"/></svg>Données hébergées en France</span>
+        <span><svg><use href="#i-bolt"/></svg>Compatible BIM / IFC</span>
+      </div>
+    </div>
+
+    <!-- Hero visual: live AI scan -->
+    <div class="reveal-scale" style="--d:300ms">
+      <div class="scan-card tilt" data-tilt="6">
+        <div class="scan-head">
+          <span class="dot-live">Analyse en cours</span>
+          <span>Lot 04 · Résidence Les Tilleuls</span>
+        </div>
+
+        <div class="scan-stage">
+          <svg viewBox="0 0 400 300" class="draw" fill="none" stroke="#533afd" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+            <!-- ground -->
+            <line x1="20" y1="260" x2="380" y2="260" style="--i:0" stroke="#061b31"/>
+            <!-- building frame -->
+            <rect x="80" y="80" width="160" height="180" style="--i:1"/>
+            <line x1="80" y1="140" x2="240" y2="140" style="--i:2"/>
+            <line x1="80" y1="200" x2="240" y2="200" style="--i:3"/>
+            <line x1="133" y1="80" x2="133" y2="260" style="--i:4"/>
+            <line x1="186" y1="80" x2="186" y2="260" style="--i:5"/>
+            <!-- annex -->
+            <rect x="240" y="150" width="90" height="110" style="--i:6" stroke="#7389ff"/>
+            <line x1="240" y1="205" x2="330" y2="205" style="--i:7" stroke="#7389ff"/>
+            <!-- crane -->
+            <polyline points="300,260 300,40 120,40" style="--i:8" stroke="#061b31"/>
+            <polyline points="300,40 360,40 360,58" style="--i:9" stroke="#061b31"/>
+            <line x1="300" y1="40" x2="270" y2="70" style="--i:10" stroke="#061b31"/>
+            <line x1="160" y1="40" x2="160" y2="70" style="--i:11" stroke="#061b31"/>
+            <!-- dimension -->
+            <line x1="80" y1="276" x2="240" y2="276" style="--i:12" stroke="#839bc8" stroke-dasharray="3 3"/>
+          </svg>
+          <div class="scan-line" aria-hidden="true"></div>
+
+          <span class="hotspot" style="left:33%;top:46%;animation-delay:2.2s" tabindex="0"><span class="tip">Coffrage R+2 — 92 % conforme</span></span>
+          <span class="hotspot" style="left:71%;top:62%;animation-delay:2.5s" tabindex="0"><span class="tip">Écart de planning : +2 j</span></span>
+          <span class="hotspot" style="left:54%;top:30%;animation-delay:2.8s" tabindex="0"><span class="tip">EPI détectés : 14/14</span></span>
+        </div>
+
+        <div class="scan-metrics">
+          <div class="scan-metric"><b data-count="87" data-suffix=" %">0 %</b><small>Avancement</small><div class="bar"><i style="--w:87%"></i></div></div>
+          <div class="scan-metric"><b data-count="1240" data-suffix=" m³">0 m³</b><small>Béton coulé</small><div class="bar"><i style="--w:64%"></i></div></div>
+          <div class="scan-metric"><b data-count="0.4" data-decimals="1" data-suffix=" %">0 %</b><small>Écart budget</small><div class="bar"><i style="--w:12%"></i></div></div>
+        </div>
+
+        <div class="float-chip c1"><svg><use href="#i-check"/></svg>Métré généré en 4 min</div>
+        <div class="float-chip c2"><svg><use href="#i-bolt"/></svg>Risque intempéries anticipé</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== MARQUEE ============================== -->
+<div class="marquee-wrap">
+  <p class="marquee-label">Ils construisent avec Structa</p>
+  <div class="marquee">
+    <div class="marquee-track">
+      <span class="client"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M3 21h18M5 21V9l7-5 7 5v12"/></svg>Bâtisol</span>
+      <span class="client"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><rect x="4" y="4" width="16" height="16"/><path d="M4 12h16M12 4v16"/></svg>Groupe Arcane</span>
+      <span class="client"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M2 20 12 4l10 16z"/></svg>Monolithe</span>
+      <span class="client"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><circle cx="12" cy="12" r="8"/><path d="M12 4v16"/></svg>Terravia</span>
+      <span class="client"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M4 20V8l8-4 8 4v12M9 20v-6h6v6"/></svg>Habitat Ouest</span>
+      <span class="client"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M3 18h18M6 18V8m6 10V4m6 14v-7"/></svg>Pylône & Fils</span>
+      <span class="client"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M4 16c4-8 12-8 16 0M2 20h20"/></svg>Ouvrages Rhône</span>
+    </div>
+  </div>
+</div>
+
+<!-- ============================== STATS ============================== -->
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="label reveal">Résultats mesurés</span>
+      <h2 class="h-lg split" data-split>Moins d'aléas. Plus de marge. Sur chaque chantier.</h2>
+    </div>
+    <div class="stats">
+      <div class="stat reveal" style="--d:0ms"><div class="stat-num"><span data-count="32">0</span><sup>%</sup></div><p>de retards en moins sur les opérations suivies</p></div>
+      <div class="stat reveal" style="--d:120ms"><div class="stat-num"><span data-count="18">0</span><sup>%</sup></div><p>d'économies matériaux grâce aux métrés IA</p></div>
+      <div class="stat reveal" style="--d:240ms"><div class="stat-num"><span data-count="4.2" data-decimals="1">0</span><sup>M€</sup></div><p>de dérives budgétaires évitées en 2026</p></div>
+      <div class="stat reveal" style="--d:360ms"><div class="stat-num"><span data-count="650">0</span><sup>+</sup></div><p>chantiers pilotés par nos modèles</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FEATURES ============================== -->
+<section class="section" id="plateforme">
+  <div class="container">
+    <div class="section-head">
+      <span class="label reveal">La plateforme</span>
+      <h2 class="h-lg split" data-split>Un copilote IA pour chaque métier du chantier.</h2>
+      <p class="lead reveal" style="--d:200ms">Bureau d'études, conduite de travaux, direction financière : chaque module se branche sur vos outils existants et apprend de vos projets.</p>
+    </div>
+
+    <div class="cards">
+      <article class="card tilt reveal" data-tilt="5" style="--d:0ms">
+        <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M4 20h16M4 20V4h10l6 6v10M14 4v6h6M8 14h8M8 17h5"/></svg></div>
+        <span class="tag">Études</span>
+        <h3 class="h-md">Métrés & DPGF automatiques</h3>
+        <p>Importez vos plans PDF ou maquettes IFC : l'IA extrait quantités, surfaces et ouvrages en quelques minutes.</p>
+        <a href="#" class="text-link">Découvrir <svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></a>
+      </article>
+
+      <article class="card tilt reveal" data-tilt="5" style="--d:120ms">
+        <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <span class="tag">Chantier</span>
+        <h3 class="h-md">Vision & suivi d'avancement</h3>
+        <p>Photos, drones et caméras fixes : la vision par ordinateur compare le réel à la maquette, jour après jour.</p>
+        <a href="#" class="text-link">Découvrir <svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></a>
+      </article>
+
+      <article class="card tilt reveal" data-tilt="5" style="--d:240ms">
+        <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M12 2 3 6v6c0 5 3.8 8.9 9 10 5.2-1.1 9-5 9-10V6l-9-4Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></div>
+        <span class="tag">Sécurité</span>
+        <h3 class="h-md">Prévention des risques</h3>
+        <p>Détection des EPI, zones dangereuses et situations à risque, avec alertes en temps réel pour le chef de chantier.</p>
+        <a href="#" class="text-link">Découvrir <svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></a>
+      </article>
+
+      <article class="card card-wide tilt reveal" data-tilt="3" style="--d:0ms">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:end">
+          <div>
+            <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-7"/></svg></div>
+            <span class="tag">Finance</span>
+            <h3 class="h-md">Prévision des coûts & trésorerie</h3>
+            <p>Nos modèles croisent avancement, prix des matériaux et historique pour anticiper chaque dérive avant qu'elle n'arrive.</p>
+            <a href="#" class="text-link">Découvrir <svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></a>
+          </div>
+          <div class="mini-chart" aria-hidden="true">
+            <span style="--h:34%;--i:0"></span><span style="--h:42%;--i:1"></span><span style="--h:38%;--i:2"></span><span style="--h:55%;--i:3"></span><span style="--h:51%;--i:4"></span><span style="--h:63%;--i:5"></span><span style="--h:60%;--i:6"></span><span style="--h:72%;--i:7"></span><span style="--h:78%;--i:8"></span><span class="hi" style="--h:92%;--i:9"></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card card-indigo tilt reveal" data-tilt="5" style="--d:120ms">
+        <div class="card-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="1"/><path d="M3 9h18M8 2v4M16 2v4M7 13h4M7 17h7"/></svg></div>
+        <span class="tag">Planification</span>
+        <h3 class="h-md">Planning prédictif</h3>
+        <p>Météo, approvisionnements, coactivité : le planning se recalcule seul et vous propose les meilleurs arbitrages.</p>
+        <a href="#" class="text-link">Découvrir <svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== PROCESS (sticky) ============================== -->
+<section class="section" id="methode">
+  <div class="container">
+    <div class="section-head">
+      <span class="label reveal">Méthode</span>
+      <h2 class="h-lg split" data-split>Du plan à la livraison, en quatre temps.</h2>
+    </div>
+
+    <div class="process">
+      <div class="process-visual" aria-hidden="true">
+        <div class="pv-index"><b class="pv-current">01</b> / 04</div>
+
+        <div class="pv-layer is-active" data-layer="0">
+          <svg viewBox="0 0 300 300" fill="none" stroke="#533afd" stroke-width="1.4" class="draw-on">
+            <rect x="40" y="40" width="220" height="220" style="--i:0"/>
+            <path d="M40 120h120v140M160 40v80M200 120h60M200 120v60h60" style="--i:1"/>
+            <path d="M60 140h80v100H60z" stroke="#7389ff" style="--i:2"/>
+            <path d="M175 60h70M175 75h50M175 90h60" stroke="#839bc8" style="--i:3"/>
+            <circle cx="100" cy="80" r="18" stroke="#061b31" style="--i:4"/>
+          </svg>
+        </div>
+        <div class="pv-layer" data-layer="1">
+          <svg viewBox="0 0 300 300" fill="none" stroke="#533afd" stroke-width="1.4" class="draw-on">
+            <path d="M150 40 260 100v100l-110 60-110-60V100z" style="--i:0"/>
+            <path d="M40 100l110 60 110-60M150 160v100" style="--i:1"/>
+            <path d="M95 130v100M205 130v100" stroke="#7389ff" style="--i:2"/>
+            <path d="M40 150l110 60 110-60" stroke="#839bc8" style="--i:3"/>
+          </svg>
+        </div>
+        <div class="pv-layer" data-layer="2">
+          <svg viewBox="0 0 300 300" fill="none" stroke="#533afd" stroke-width="1.4" class="draw-on">
+            <path d="M30 250h240" stroke="#061b31" style="--i:0"/>
+            <rect x="50" y="170" width="30" height="80" style="--i:1"/>
+            <rect x="95" y="130" width="30" height="120" style="--i:2"/>
+            <rect x="140" y="150" width="30" height="100" style="--i:3"/>
+            <rect x="185" y="90" width="30" height="160" style="--i:4"/>
+            <rect x="230" y="60" width="30" height="190" stroke="#7389ff" style="--i:5"/>
+            <polyline points="65,150 110,110 155,125 200,70 245,40" stroke="#061b31" style="--i:6"/>
+          </svg>
+        </div>
+        <div class="pv-layer" data-layer="3">
+          <svg viewBox="0 0 300 300" fill="none" stroke="#533afd" stroke-width="1.4" class="draw-on">
+            <circle cx="150" cy="150" r="100" style="--i:0"/>
+            <circle cx="150" cy="150" r="66" stroke="#7389ff" style="--i:1"/>
+            <circle cx="150" cy="150" r="32" stroke="#839bc8" style="--i:2"/>
+            <path d="m118 152 22 22 44-50" stroke="#061b31" stroke-width="2" style="--i:3"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="steps">
+        <div class="step is-active" data-step="0">
+          <span class="step-num">01</span>
+          <h3>Connecter vos données</h3>
+          <p>Plans, maquettes BIM, DCE, ERP, photos de chantier : Structa ingère vos sources existantes, sans double saisie.</p>
+          <ul>
+            <li><svg><use href="#i-check"/></svg>Connecteurs Revit, Archicad, Excel, SAP</li>
+            <li><svg><use href="#i-check"/></svg>Mise en route en moins de 10 jours</li>
+          </ul>
+        </div>
+        <div class="step" data-step="1">
+          <span class="step-num">02</span>
+          <h3>Modéliser le chantier</h3>
+          <p>Un jumeau numérique vivant est généré, enrichi à chaque relevé terrain et à chaque passage de drone.</p>
+          <ul>
+            <li><svg><use href="#i-check"/></svg>Comparaison maquette / réel au centimètre</li>
+            <li><svg><use href="#i-check"/></svg>Historique visuel daté et opposable</li>
+          </ul>
+        </div>
+        <div class="step" data-step="2">
+          <span class="step-num">03</span>
+          <h3>Anticiper les dérives</h3>
+          <p>Nos modèles prédictifs détectent retards, surcoûts et risques sécurité plusieurs semaines à l'avance.</p>
+          <ul>
+            <li><svg><use href="#i-check"/></svg>Alertes priorisées par impact financier</li>
+            <li><svg><use href="#i-check"/></svg>Scénarios de rattrapage chiffrés</li>
+          </ul>
+        </div>
+        <div class="step" data-step="3">
+          <span class="step-num">04</span>
+          <h3>Livrer sereinement</h3>
+          <p>Réserves, DOE et réception : l'IA prépare les livrables et trace chaque décision jusqu'à la remise des clés.</p>
+          <ul>
+            <li><svg><use href="#i-check"/></svg>DOE généré automatiquement</li>
+            <li><svg><use href="#i-check"/></svg>Levée des réserves suivie en temps réel</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== BLUEPRINT ============================== -->
+<section class="section blueprint-section" id="jumeau">
+  <div class="container blueprint-grid">
+    <div>
+      <span class="label reveal">Jumeau numérique</span>
+      <h2 class="h-lg split" data-split>Votre ouvrage, dessiné en temps réel par l'IA.</h2>
+      <p class="lead reveal" style="--d:200ms">Faites défiler : le modèle se construit sous vos yeux, comme sur le terrain — niveau par niveau, contrôlé à chaque étape.</p>
+      <div class="bp-list">
+        <div class="bp-item reveal" style="--d:0ms"><span>Précision géométrique</span><b>± 1,5 cm</b></div>
+        <div class="bp-item reveal" style="--d:80ms"><span>Fréquence de mise à jour</span><b>Quotidienne</b></div>
+        <div class="bp-item reveal" style="--d:160ms"><span>Formats</span><b>IFC · RVT · DWG · PDF</b></div>
+      </div>
+    </div>
+
+    <div class="blueprint reveal-scale" data-blueprint>
+      <svg viewBox="0 0 500 400" aria-hidden="true">
+        <g class="bp-draw">
+          <path class="bp bp-strong" d="M40 360h420"/>
+          <path class="bp" d="M90 360V120h220v240"/>
+          <path class="bp" d="M90 300h220M90 240h220M90 180h220"/>
+          <path class="bp" d="M145 120v240M200 120v240M255 120v240"/>
+          <path class="bp" d="M310 360V200h110v160M310 280h110"/>
+          <path class="bp bp-strong" d="M90 120l110-60 110 60"/>
+          <path class="bp" d="M105 315h25v30h-25zM160 315h25v30h-25zM215 315h25v30h-25zM270 315h25v30h-25z"/>
+          <path class="bp" d="M105 255h25v30h-25zM160 255h25v30h-25zM215 255h25v30h-25zM270 255h25v30h-25z"/>
+          <path class="bp" d="M105 195h25v30h-25zM160 195h25v30h-25zM215 195h25v30h-25zM270 195h25v30h-25z"/>
+          <path class="bp" d="M105 135h25v30h-25zM270 135h25v30h-25z"/>
+          <path class="bp" d="M340 300h50v60h-50z"/>
+          <path class="bp bp-dim" d="M60 120v240M60 120h20M60 360h20M90 385h220M90 378v14M310 378v14"/>
+          <path class="bp bp-dim" d="M440 200v160"/>
+        </g>
+        <text x="30" y="245" transform="rotate(-90 30 245)">H = 18,40 m</text>
+        <text x="175" y="398">L = 32,00 m</text>
+        <text x="320" y="192">ANNEXE B</text>
+        <text x="318" y="132">R+4</text>
+      </svg>
+      <div class="bp-readout">Modélisation <b class="bp-pct">0</b> % · Niveau <b class="bp-lvl">RDC</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== HORIZONTAL USE-CASES ============================== -->
+<section class="hscroll" id="cas">
+  <div class="hscroll-sticky">
+    <div class="container" style="margin-bottom:48px">
+      <span class="label reveal">Cas d'usage</span>
+      <h2 class="h-lg split" data-split>Du logement collectif aux ouvrages d'art.</h2>
+    </div>
+    <div class="hscroll-track">
+      <article class="case">
+        <div class="case-art" aria-hidden="true"><svg viewBox="0 0 400 500" fill="none" stroke="#d6d9fc" stroke-width="1"><path d="M60 460V180h120v280M180 460V100h140v360M60 220h120M60 260h120M60 300h120M60 340h120M180 140h140M180 180h140M180 220h140M180 260h140"/></svg></div>
+        <div class="case-top"><span>Logement collectif</span><span class="case-arrow"><svg><use href="#i-arrow"/></svg></span></div>
+        <div><div class="case-kpi">−27 %</div><h3>Délais de gros œuvre</h3><p>148 logements livrés 6 semaines en avance grâce au planning prédictif et au suivi drone hebdomadaire.</p></div>
+      </article>
+      <article class="case">
+        <div class="case-art" aria-hidden="true"><svg viewBox="0 0 400 500" fill="none" stroke="#d6d9fc" stroke-width="1"><path d="M20 360c90-160 270-160 360 0M20 360h360M80 360v-70M140 360v-120M200 360v-135M260 360v-120M320 360v-70"/></svg></div>
+        <div class="case-top"><span>Ouvrage d'art</span><span class="case-arrow"><svg><use href="#i-arrow"/></svg></span></div>
+        <div><div class="case-kpi">0</div><h3>Accident grave</h3><p>Détection en continu des EPI et des zones de levage sur un viaduc de 420 m, 18 mois de travaux.</p></div>
+      </article>
+      <article class="case">
+        <div class="case-art" aria-hidden="true"><svg viewBox="0 0 400 500" fill="none" stroke="#d6d9fc" stroke-width="1"><path d="M40 440h320M70 440V220l130-90 130 90v220M70 300h260M140 440v-80h120v80"/></svg></div>
+        <div class="case-top"><span>Équipement public</span><span class="case-arrow"><svg><use href="#i-arrow"/></svg></span></div>
+        <div><div class="case-kpi">−1,1 M€</div><h3>Sur le budget initial</h3><p>Métrés IA et optimisation des commandes béton sur un groupe scolaire de 9 000 m².</p></div>
+      </article>
+      <article class="case">
+        <div class="case-art" aria-hidden="true"><svg viewBox="0 0 400 500" fill="none" stroke="#d6d9fc" stroke-width="1"><path d="M40 420h320M60 420V260h280v160M60 300h280M100 260V180h200v80M140 180V120h120v60"/></svg></div>
+        <div class="case-top"><span>Réhabilitation</span><span class="case-arrow"><svg><use href="#i-arrow"/></svg></span></div>
+        <div><div class="case-kpi">×3</div><h3>Vitesse de relevé existant</h3><p>Scan 3D et reconnaissance automatique des ouvrages sur un immeuble haussmannien en site occupé.</p></div>
+      </article>
+      <article class="case">
+        <div class="case-art" aria-hidden="true"><svg viewBox="0 0 400 500" fill="none" stroke="#d6d9fc" stroke-width="1"><path d="M30 420h340M60 420V200h80v220M160 420V260h80v160M260 420V160h80v260M60 240h80M260 200h80M260 240h80"/></svg></div>
+        <div class="case-top"><span>Logistique & industrie</span><span class="case-arrow"><svg><use href="#i-arrow"/></svg></span></div>
+        <div><div class="case-kpi">98 %</div><h3>Conformité au premier contrôle</h3><p>Contrôle qualité automatisé des dallages et charpentes sur une plateforme de 40 000 m².</p></div>
+      </article>
+    </div>
+    <div class="hscroll-progress"><i></i></div>
+  </div>
+</section>
+
+<!-- ============================== QUOTE ============================== -->
+<section class="section">
+  <div class="container">
+    <span class="label reveal">Témoignage</span>
+    <blockquote class="quote" data-quote>
+      « Avec Structa, nos conducteurs de travaux ont arrêté de courir après l'information. L'IA voit les <em class="hl">dérives</em> avant nous, et chaque réunion de chantier commence par des <em class="hl">décisions</em>, plus par des constats. »
+    </blockquote>
+    <div class="quote-author reveal">
+      <div class="avatar">CL</div>
+      <div><b>Claire Lemaire</b><small>Directrice travaux, Groupe Arcane</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== CTA ============================== -->
+<section class="container" id="contact">
+  <div class="cta reveal-scale">
+    <svg class="cta-lines" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1">
+      <path d="M0 320h1200M0 260h1200M0 200h1200M0 140h1200M0 80h1200" stroke-dasharray="2 6"/>
+      <path d="M800 400V60h240v340M860 400V120M920 400V120M980 400V120"/>
+    </svg>
+    <span class="label is-visible" style="color:#d6d9fc">Prêt à démarrer ?</span>
+    <h2 class="h-lg split" data-split>Lancez un pilote sur votre prochain chantier, en 10 jours.</h2>
+    <p class="lead">Nos ingénieurs BTP et data scientists vous accompagnent de l'import des plans aux premiers résultats.</p>
+    <div class="btn-row">
+      <a href="#" class="btn btn-white magnetic">Demander une démo <svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></a>
+      <a href="#" class="btn btn-ghost-light magnetic">Parler à un expert</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================== FOOTER ============================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="#" class="logo">
+          <svg class="logo-mark" viewBox="0 0 28 28" fill="none">
+            <rect class="lm-a" x="3" y="6" width="6" height="19" rx="1" fill="#533afd"/>
+            <rect class="lm-b" x="11" y="12" width="6" height="13" rx="1" fill="#7389ff"/>
+            <rect x="19" y="3" width="6" height="22" rx="1" fill="#061b31"/>
+          </svg>
+          Structa
+        </a>
+        <p class="muted" style="max-width:280px;font-size:14px;margin-top:16px">L'intelligence artificielle conçue avec et pour les professionnels du BTP.</p>
+      </div>
+      <div><h4>Plateforme</h4><ul><li><a href="#">Métrés IA</a></li><li><a href="#">Vision chantier</a></li><li><a href="#">Planning prédictif</a></li><li><a href="#">Sécurité</a></li></ul></div>
+      <div><h4>Solutions</h4><ul><li><a href="#">Entreprises générales</a></li><li><a href="#">Bureaux d'études</a></li><li><a href="#">Maîtres d'ouvrage</a></li><li><a href="#">Collectivités</a></li></ul></div>
+      <div><h4>Ressources</h4><ul><li><a href="#">Études de cas</a></li><li><a href="#">Blog</a></li><li><a href="#">Documentation</a></li><li><a href="#">Webinaires</a></li></ul></div>
+      <div><h4>Entreprise</h4><ul><li><a href="#">À propos</a></li><li><a href="#">Carrières</a></li><li><a href="#">Presse</a></li><li><a href="#">Contact</a></li></ul></div>
+    </div>
+    <div class="footer-word" aria-hidden="true">Structa</div>
+    <div class="footer-bottom">
+      <span>© 2026 Structa. Tous droits réservés.</span>
+      <span>Mentions légales · Confidentialité · Cookies</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
