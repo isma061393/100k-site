@@ -1,4 +1,4 @@
-# Structa — site vitrine BTP × IA
+# Bâti Construction — site vitrine BTP × IA
 
 Site statique ultra-animé (HTML/CSS/JS, sans dépendance) inspiré du style « indigo-ink ledger » de Stripe.
 
