@@ -1,4 +1,4 @@
-# Bâti Construction — site vitrine BTP × IA
+# Le Rénovateur de l'Extrême — site vitrine rénovation
 
 Site statique ultra-animé (HTML/CSS/JS, sans dépendance) inspiré du style « indigo-ink ledger » de Stripe.
 
