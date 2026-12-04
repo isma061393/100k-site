@@ -3,23 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bâti Construction — L'IA au service du BTP</title>
-  <meta name="description" content="Bâti Construction conçoit des outils d'IA pour le BTP : métrés automatiques, suivi de chantier par vision, planification prédictive et maîtrise des coûts.">
+  <title>Le Rénovateur de l'Extrême — Plomberie, électricité, rénovation, paysagisme</title>
+  <meta name="description" content="Plomberie, électricité, rénovation intérieure et paysagisme : un seul interlocuteur, un prix ferme et une maison qui prend de la valeur. Réservez votre devis gratuit.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="img/hero-apres.webp">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<!-- SVG sprite -->
+<!-- Icons -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-chev" viewBox="0 0 16 16"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="i-check" viewBox="0 0 16 16"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="i-shield" viewBox="0 0 16 16"><path d="M8 1.5 2.5 3.5v4c0 3.3 2.3 5.9 5.5 7 3.2-1.1 5.5-3.7 5.5-7v-4L8 1.5Z" fill="none" stroke-width="1.5" stroke-linejoin="round"/></symbol>
-  <symbol id="i-bolt" viewBox="0 0 16 16"><path d="M9 1.5 3 9h4.5L7 14.5 13 7H8.5L9 1.5Z" fill="none" stroke-width="1.5" stroke-linejoin="round"/></symbol>
-  <symbol id="i-crane" viewBox="0 0 24 24"><path d="M6 22V3m0 0h14M6 3 2 7m4-4 4 4M18 3v6m-2 0h4v3h-4zM3 22h8M6 8h4M6 13h4M6 18h4" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <defs>
+    <symbol id="i-chev" viewBox="0 0 16 16"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 16 16"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-star" viewBox="0 0 16 16"><path d="m8 1.3 2 4.3 4.6.5-3.4 3.2.9 4.6L8 11.6l-4.1 2.3.9-4.6L1.4 6.1 6 5.6 8 1.3Z" fill="currentColor"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2.5 4 5.5v6c0 5 3.4 8.8 8 10 4.6-1.2 8-5 8-10v-6l-8-3Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-euro" viewBox="0 0 24 24"><path d="M18 6.5A7 7 0 1 0 18 17.5M4 10h10M4 14h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-broom" viewBox="0 0 24 24"><path d="M14 3 9.5 11M6 12h7l2 9H4l2-9ZM8 17v4M11 17v4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6 6.6 6 11a6 6 0 0 1-12 0c0-4.4 6-11 6-11Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 5 13.5h6L10 22l9-12h-6.2L13 2Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-roller" viewBox="0 0 24 24"><rect x="3" y="3" width="15" height="6" rx="1" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M18 6h3v5h-9v3M11 14h2v7h-2z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-14 15-15-1 10-7 15-15 15Zm0 0 7-7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-home-up" viewBox="0 0 24 24"><path d="M3 11 12 4l9 7M5.5 9.5V20h13V9.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9 15.5l3-3 3 3M12 12.5V18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3 10h18M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-drag" viewBox="0 0 24 24"><path d="M9 7 4 12l5 5M15 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
 </svg>
 
 <div class="progress" aria-hidden="true"></div>
@@ -27,473 +39,462 @@
 
 <!-- ============================== NAV ============================== -->
 <header class="nav">
-  <div class="container">
-    <a href="#" class="logo" aria-label="Bâti Construction, accueil">
-      <svg class="logo-mark" viewBox="0 0 28 28" fill="none">
-        <rect class="lm-a" x="3" y="6" width="6" height="19" rx="1" fill="#533afd"/>
-        <rect class="lm-b" x="11" y="12" width="6" height="13" rx="1" fill="#7389ff"/>
-        <rect x="19" y="3" width="6" height="22" rx="1" fill="#061b31"/>
+  <div class="container nav-in">
+    <a href="#" class="logo" aria-label="Le Rénovateur de l'Extrême, accueil">
+      <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <rect width="40" height="40" rx="6" fill="#533afd"/>
+        <path class="lm-roof" d="M8 21 20 10l12 11" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path class="lm-bolt" d="M21.5 17 16 25h4.5l-1.5 6 6-8.5h-4.5l1-5.5Z" fill="#fff"/>
       </svg>
-      Bâti<span class="logo-light">Construction</span>
+      <span class="logo-txt"><b>Le Rénovateur</b><i>de l'Extrême</i></span>
     </a>
-    <nav>
+    <nav aria-label="Navigation principale">
       <ul class="nav-links">
-        <li><a href="#plateforme">Plateforme</a></li>
+        <li><a href="#metiers">Nos métiers</a></li>
+        <li><a href="#devis">Devis</a></li>
+        <li><a href="#realisations">Avant / Après</a></li>
         <li><a href="#methode">Méthode</a></li>
-        <li><a href="#jumeau">Jumeau numérique</a></li>
-        <li><a href="#cas">Cas d'usage</a></li>
         <li><a href="#avis">Avis</a></li>
-        <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
     <div class="nav-cta">
-      <a href="#" class="btn btn-ghost magnetic">Se connecter</a>
-      <a href="#contact" class="btn btn-primary magnetic">Réserver un appel <svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></a>
+      <span class="nav-rating"><svg width="14" height="14"><use href="#i-star"/></svg>4,9/5</span>
+      <a href="#devis" class="btn btn-primary magnetic"><span class="hide-sm">Réserver mon devis</span><span class="show-sm">Devis gratuit</span> <svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></a>
     </div>
   </div>
 </header>
 
 <main>
 
-<!-- ============================== HERO ============================== -->
-<section class="hero">
+<!-- ============================== 1. HERO ============================== -->
+<section class="hero" id="top">
   <div class="hero-mesh" aria-hidden="true"></div>
   <canvas class="hero-canvas" aria-hidden="true"></canvas>
-  <div class="hero-fade" aria-hidden="true"></div>
 
   <div class="container hero-grid">
-    <div>
-      <a href="#plateforme" class="pill reveal">
-        <span class="pill-tag">Nouveau</span>
-        Vision IA 2.0 — suivi de chantier par drone
+    <div class="hero-copy">
+      <a href="#avis" class="pill reveal">
+        <span class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+        4,9/5 · plus de 320 avis clients
         <svg class="chev" width="12" height="12"><use href="#i-chev"/></svg>
       </a>
 
       <h1 class="display split" data-split>
-        L'IA qui <span class="shimmer">bâtit</span> plus vite, plus juste, plus sûr.
+        Votre maison mérite une rénovation <span class="shimmer">extraordinaire.</span>
       </h1>
 
-      <p class="lead reveal" style="--d:500ms">
-        Des métrés aux plannings, notre IA transforme vos plans, photos et données de chantier en décisions fiables — pour livrer à l'heure, sans dépasser le budget.
+      <p class="lead reveal" style="--d:450ms">
+        Plomberie, électricité, rénovation intérieure et paysagisme&nbsp;: un seul interlocuteur, un prix ferme, et une maison qui prend de la valeur dès la fin du chantier.
       </p>
 
-      <div class="btn-row reveal" style="--d:650ms">
-        <a href="#contact" class="btn btn-primary magnetic">Démarrer un projet pilote <svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></a>
-        <a href="#methode" class="btn btn-ghost magnetic">
-          <svg width="16" height="16" stroke="currentColor"><use href="#i-crane"/></svg>
-          Voir la plateforme
-        </a>
+      <div class="btn-row reveal" style="--d:600ms">
+        <a href="#devis" class="btn btn-primary btn-lg magnetic">Réserver mon devis gratuit <svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></a>
+        <a href="#realisations" class="btn btn-ghost btn-lg magnetic"><svg width="16" height="16"><use href="#i-drag"/></svg>Voir les avant / après</a>
       </div>
 
-      <div class="hero-meta reveal" style="--d:800ms">
-        <span><svg><use href="#i-shield"/></svg>Données hébergées en France</span>
-        <span><svg><use href="#i-bolt"/></svg>Compatible BIM / IFC</span>
+      <div class="trust reveal" style="--d:750ms">
+        <div class="faces">
+          <img src="img/face-sophie.webp" alt="" width="44" height="44">
+          <img src="img/face-thomas.webp" alt="" width="44" height="44">
+          <img src="img/face-nathalie.webp" alt="" width="44" height="44">
+          <img src="img/face-mai.webp" alt="" width="44" height="44">
+          <img src="img/face-monique.webp" alt="" width="44" height="44">
+          <span class="faces-more">+1k</span>
+        </div>
+        <p><b>Plus de 1 200 familles</b><br>nous ont confié leur maison</p>
       </div>
     </div>
 
-    <!-- Hero visual: interactive 3D neural network shaped like a building -->
-    <div class="neural-wrap reveal-scale" style="--d:300ms">
-      <div class="neural" data-neural>
-        <div class="neural-glow" aria-hidden="true"></div>
-        <canvas class="neural-canvas" aria-label="Réseau neuronal en 3D formant un immeuble, qui réagit au curseur"></canvas>
-        <div class="neural-tags" aria-hidden="true">
-          <span class="ntag" data-node="top">Livraison prévue</span>
-          <span class="ntag" data-node="crane">Levage</span>
-          <span class="ntag" data-node="planning">Planning</span>
-          <span class="ntag" data-node="metres">Métrés</span>
-          <span class="ntag" data-node="safety">Sécurité</span>
-          <span class="ntag" data-node="budget">Budget</span>
+    <!-- Hero before / after -->
+    <div class="hero-visual reveal-scale" style="--d:250ms">
+      <div class="hero-stage tilt" data-tilt="5">
+        <div class="ba ba-hero" data-ba data-intro tabindex="0" role="slider" aria-label="Comparer avant et après rénovation du salon" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+          <img class="ba-after" src="img/hero-apres.webp" alt="Salon après rénovation : volumes ouverts, parquet, lumière" width="1600" height="1200">
+          <img class="ba-before" src="img/hero-avant.webp" alt="Le même salon avant rénovation, terne et abîmé" width="1600" height="1200">
+          <span class="ba-tag ba-tag-before">Avant</span>
+          <span class="ba-tag ba-tag-after">Après</span>
+          <div class="ba-handle"><span class="ba-knob"><svg width="20" height="20"><use href="#i-drag"/></svg></span></div>
         </div>
-        <div class="neural-hud">
-          <span class="dot-live">Modèle actif</span>
-          <span><b class="n-count">0</b> neurones · <b class="n-signals">0</b> signaux</span>
+
+        <div class="chip chip-a">
+          <span class="chip-ico"><svg><use href="#i-home-up"/></svg></span>
+          <span><b>Une maison valorisée</b><small>Salon + cuisine ouverte · 6 semaines</small></span>
         </div>
-        <div class="neural-readout">
-          <small>Prédiction</small>
-          <b class="n-pred">Livraison à J-12</b>
-          <div class="n-conf"><i></i></div>
-          <small class="n-conf-txt">Confiance 94 %</small>
+        <div class="chip chip-b">
+          <img src="img/face-karim.webp" alt="" width="40" height="40">
+          <span><b>Karim, chef de projet</b><small>« Je passe chez vous cette semaine ? »</small></span>
         </div>
-        <p class="neural-hint">Bougez la souris pour orienter le modèle · cliquez pour envoyer un signal</p>
+        <div class="chip chip-c"><svg><use href="#i-clock"/></svg>Devis sous 48 h</div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============================== MARQUEE ============================== -->
-<div class="marquee-wrap">
-  <p class="marquee-label">Ils construisent avec nous</p>
-  <div class="marquee">
-    <div class="marquee-track">
-      <span class="client"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M3 21h18M5 21V9l7-5 7 5v12"/></svg>Bâtisol</span>
-      <span class="client"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><rect x="4" y="4" width="16" height="16"/><path d="M4 12h16M12 4v16"/></svg>Groupe Arcane</span>
-      <span class="client"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M2 20 12 4l10 16z"/></svg>Monolithe</span>
-      <span class="client"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><circle cx="12" cy="12" r="8"/><path d="M12 4v16"/></svg>Terravia</span>
-      <span class="client"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M4 20V8l8-4 8 4v12M9 20v-6h6v6"/></svg>Habitat Ouest</span>
-      <span class="client"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M3 18h18M6 18V8m6 10V4m6 14v-7"/></svg>Pylône & Fils</span>
-      <span class="client"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M4 16c4-8 12-8 16 0M2 20h20"/></svg>Ouvrages Rhône</span>
-    </div>
+<!-- Guarantees marquee -->
+<div class="marquee" aria-label="Nos engagements">
+  <div class="marquee-track">
+    <span><svg><use href="#i-shield"/></svg>Garantie décennale</span>
+    <span><svg><use href="#i-clock"/></svg>Devis gratuit sous 48 h</span>
+    <span><svg><use href="#i-euro"/></svg>Prix ferme et définitif</span>
+    <span><svg><use href="#i-broom"/></svg>Chantier propre, maison protégée</span>
+    <span><svg><use href="#i-cal"/></svg>Délais tenus, par écrit</span>
+    <span><svg><use href="#i-home-up"/></svg>Aides et primes rénovation : on s'en occupe</span>
+  </div>
+  <div class="marquee-track" aria-hidden="true">
+    <span><svg><use href="#i-shield"/></svg>Garantie décennale</span>
+    <span><svg><use href="#i-clock"/></svg>Devis gratuit sous 48 h</span>
+    <span><svg><use href="#i-euro"/></svg>Prix ferme et définitif</span>
+    <span><svg><use href="#i-broom"/></svg>Chantier propre, maison protégée</span>
+    <span><svg><use href="#i-cal"/></svg>Délais tenus, par écrit</span>
+    <span><svg><use href="#i-home-up"/></svg>Aides et primes rénovation : on s'en occupe</span>
   </div>
 </div>
 
-<!-- ============================== STATS ============================== -->
-<section class="section">
+<!-- ============================== 2. MÉTIERS ============================== -->
+<section class="section" id="metiers">
   <div class="container">
-    <div class="section-head">
-      <span class="label reveal">Résultats mesurés</span>
-      <h2 class="h-lg split" data-split>Moins d'aléas. Plus de marge. Sur chaque chantier.</h2>
-    </div>
-    <div class="stats">
-      <div class="stat reveal" style="--d:0ms"><div class="stat-num"><span data-count="32">0</span><sup>%</sup></div><p>de retards en moins sur les opérations suivies</p></div>
-      <div class="stat reveal" style="--d:120ms"><div class="stat-num"><span data-count="18">0</span><sup>%</sup></div><p>d'économies matériaux grâce aux métrés IA</p></div>
-      <div class="stat reveal" style="--d:240ms"><div class="stat-num"><span data-count="4.2" data-decimals="1">0</span><sup>M€</sup></div><p>de dérives budgétaires évitées en 2026</p></div>
-      <div class="stat reveal" style="--d:360ms"><div class="stat-num"><span data-count="650">0</span><sup>+</sup></div><p>chantiers pilotés par nos modèles</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============================== FEATURES ============================== -->
-<section class="section" id="plateforme">
-  <div class="container">
-    <div class="section-head">
-      <span class="label reveal">La plateforme</span>
-      <h2 class="h-lg split" data-split>Un copilote IA pour chaque métier du chantier.</h2>
-      <p class="lead reveal" style="--d:200ms">Bureau d'études, conduite de travaux, direction financière : chaque module se branche sur vos outils existants et apprend de vos projets.</p>
+    <div class="section-head row-head">
+      <div>
+        <span class="label reveal">Nos 4 métiers</span>
+        <h2 class="h-lg split" data-split>Quatre savoir-faire. Un seul interlocuteur. Zéro mauvaise surprise.</h2>
+      </div>
+      <p class="lead reveal" style="--d:150ms">Chaque euro investi chez vous doit se voir, se vivre… et se revendre. On rénove pour votre confort d'aujourd'hui et pour la valeur de votre bien demain.</p>
     </div>
 
-    <div class="cards">
-      <article class="card tilt reveal" data-tilt="5" style="--d:0ms">
-        <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M4 20h16M4 20V4h10l6 6v10M14 4v6h6M8 14h8M8 17h5"/></svg></div>
-        <span class="tag">Études</span>
-        <h3 class="h-md">Métrés & DPGF automatiques</h3>
-        <p>Importez vos plans PDF ou maquettes IFC : l'IA extrait quantités, surfaces et ouvrages en quelques minutes.</p>
-        <a href="#" class="text-link">Découvrir <svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></a>
-      </article>
-
-      <article class="card tilt reveal" data-tilt="5" style="--d:120ms">
-        <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></div>
-        <span class="tag">Chantier</span>
-        <h3 class="h-md">Vision & suivi d'avancement</h3>
-        <p>Photos, drones et caméras fixes : la vision par ordinateur compare le réel à la maquette, jour après jour.</p>
-        <a href="#" class="text-link">Découvrir <svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></a>
-      </article>
-
-      <article class="card tilt reveal" data-tilt="5" style="--d:240ms">
-        <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M12 2 3 6v6c0 5 3.8 8.9 9 10 5.2-1.1 9-5 9-10V6l-9-4Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></div>
-        <span class="tag">Sécurité</span>
-        <h3 class="h-md">Prévention des risques</h3>
-        <p>Détection des EPI, zones dangereuses et situations à risque, avec alertes en temps réel pour le chef de chantier.</p>
-        <a href="#" class="text-link">Découvrir <svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></a>
-      </article>
-
-      <article class="card card-wide tilt reveal" data-tilt="3" style="--d:0ms">
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:end">
-          <div>
-            <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-7"/></svg></div>
-            <span class="tag">Finance</span>
-            <h3 class="h-md">Prévision des coûts & trésorerie</h3>
-            <p>Nos modèles croisent avancement, prix des matériaux et historique pour anticiper chaque dérive avant qu'elle n'arrive.</p>
-            <a href="#" class="text-link">Découvrir <svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></a>
-          </div>
-          <div class="mini-chart" aria-hidden="true">
-            <span style="--h:34%;--i:0"></span><span style="--h:42%;--i:1"></span><span style="--h:38%;--i:2"></span><span style="--h:55%;--i:3"></span><span style="--h:51%;--i:4"></span><span style="--h:63%;--i:5"></span><span style="--h:60%;--i:6"></span><span style="--h:72%;--i:7"></span><span style="--h:78%;--i:8"></span><span class="hi" style="--h:92%;--i:9"></span>
-          </div>
+    <div class="trades">
+      <article class="trade tilt reveal" data-tilt="6" style="--d:0ms">
+        <div class="trade-img"><img src="img/s-plomb.webp" alt="Robinetterie neuve posée par un plombier" loading="lazy" width="900" height="1125"></div>
+        <div class="trade-body">
+          <span class="trade-ico"><svg><use href="#i-drop"/></svg></span>
+          <h3>Plomberie</h3>
+          <p>Salle de bain, douche à l'italienne, chauffe-eau, fuites. Le confort au quotidien.</p>
+          <span class="plus">+ Une salle d'eau qui fait signer les acheteurs</span>
+          <div class="trade-who"><img src="img/face-patrick.webp" alt="" width="28" height="28">Patrick, maître plombier</div>
         </div>
       </article>
-
-      <article class="card card-indigo tilt reveal" data-tilt="5" style="--d:120ms">
-        <div class="card-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="1"/><path d="M3 9h18M8 2v4M16 2v4M7 13h4M7 17h7"/></svg></div>
-        <span class="tag">Planification</span>
-        <h3 class="h-md">Planning prédictif</h3>
-        <p>Météo, approvisionnements, coactivité : le planning se recalcule seul et vous propose les meilleurs arbitrages.</p>
-        <a href="#" class="text-link">Découvrir <svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></a>
+      <article class="trade tilt reveal" data-tilt="6" style="--d:100ms">
+        <div class="trade-img"><img src="img/s-elec.webp" alt="Électricien en intervention sur une installation" loading="lazy" width="900" height="1125"></div>
+        <div class="trade-body">
+          <span class="trade-ico"><svg><use href="#i-bolt"/></svg></span>
+          <h3>Électricité</h3>
+          <p>Mise aux normes, tableau neuf, éclairage d'ambiance, prises et domotique.</p>
+          <span class="plus">+ La sécurité de votre famille, un diagnostic qui rassure</span>
+          <div class="trade-who"><img src="img/face-hugo.webp" alt="" width="28" height="28">Hugo, électricien</div>
+        </div>
+      </article>
+      <article class="trade tilt reveal" data-tilt="6" style="--d:200ms">
+        <div class="trade-img"><img src="img/s-renov.webp" alt="Artisan en pleine rénovation intérieure" loading="lazy" width="900" height="1125"></div>
+        <div class="trade-body">
+          <span class="trade-ico"><svg><use href="#i-roller"/></svg></span>
+          <h3>Rénovation intérieure</h3>
+          <p>Cuisine, sols, murs, ouverture d'espaces, peinture. Des volumes repensés.</p>
+          <span class="plus">+ Des m² mieux vécus, une maison qui vaut plus</span>
+          <div class="trade-who"><img src="img/face-laurent.webp" alt="" width="28" height="28">Laurent, rénovateur</div>
+        </div>
+      </article>
+      <article class="trade tilt reveal" data-tilt="6" style="--d:300ms">
+        <div class="trade-img"><img src="img/s-jardin.webp" alt="Allée de jardin bordée de rosiers" loading="lazy" width="900" height="1125"></div>
+        <div class="trade-body">
+          <span class="trade-ico"><svg><use href="#i-leaf"/></svg></span>
+          <h3>Paysagisme</h3>
+          <p>Terrasse, pelouse, massifs, clôtures et éclairage extérieur.</p>
+          <span class="plus">+ Une pièce à vivre en plus, une 1<sup>re</sup> impression parfaite</span>
+          <div class="trade-who"><img src="img/face-isabelle.webp" alt="" width="28" height="28">Isabelle, paysagiste</div>
+        </div>
       </article>
     </div>
   </div>
 </section>
 
-<!-- ============================== PROCESS (sticky) ============================== -->
+<!-- ============================== 3. DEVIS / CALENDAR ============================== -->
+<section class="section devis" id="devis">
+  <div class="devis-glow" aria-hidden="true"></div>
+  <div class="container devis-grid">
+    <div class="devis-copy">
+      <span class="label is-visible">Devis gratuit · sans engagement</span>
+      <h2 class="h-lg split" data-split>Réservez votre visite devis en 30 secondes.</h2>
+      <p class="lead reveal">Choisissez votre métier, votre jour, votre heure. On vient chez vous, on écoute votre projet, et vous recevez un devis clair et ferme sous 48&nbsp;h.</p>
+
+      <div class="host reveal" style="--d:120ms">
+        <img src="img/face-karim.webp" alt="Karim, chef de projet" width="72" height="72">
+        <div>
+          <b>Karim, votre chef de projet</b>
+          <p>« Je viens moi-même, je mesure, je vous conseille. Et ce qui est écrit sur le devis est ce que vous payez. Point. »</p>
+        </div>
+      </div>
+
+      <ul class="promises reveal" style="--d:200ms">
+        <li><svg><use href="#i-check"/></svg>Visite et devis 100&nbsp;% gratuits</li>
+        <li><svg><use href="#i-check"/></svg>Prix ferme : aucun supplément caché</li>
+        <li><svg><use href="#i-check"/></svg>Rappel la veille pour confirmer</li>
+      </ul>
+    </div>
+
+    <div class="booking-scene">
+      <div class="booking-back" aria-hidden="true"></div>
+      <form class="booking" data-booking aria-label="Réserver une visite devis">
+        <div class="bk-head">
+          <img src="img/face-karim.webp" alt="" width="40" height="40">
+          <div><b>Visite devis à domicile</b><small>45 min · Gratuit · Sans engagement</small></div>
+          <span class="bk-badge">Offert</span>
+        </div>
+
+        <div class="bk-step">
+          <small class="bk-label">1. Votre projet</small>
+          <div class="bk-types" role="radiogroup" aria-label="Type de projet">
+            <button type="button" class="type" data-type="Plomberie"><svg><use href="#i-drop"/></svg>Plomberie</button>
+            <button type="button" class="type" data-type="Électricité"><svg><use href="#i-bolt"/></svg>Électricité</button>
+            <button type="button" class="type" data-type="Rénovation"><svg><use href="#i-roller"/></svg>Rénovation</button>
+            <button type="button" class="type" data-type="Paysagisme"><svg><use href="#i-leaf"/></svg>Paysagisme</button>
+          </div>
+        </div>
+
+        <div class="bk-body">
+          <div class="bk-cal">
+            <div class="bk-month">
+              <small class="bk-label">2. Votre jour</small>
+              <span class="bk-month-name"></span>
+            </div>
+            <div class="bk-week"><span>L</span><span>M</span><span>M</span><span>J</span><span>V</span><span>S</span><span>D</span></div>
+            <div class="bk-days"></div>
+          </div>
+          <div class="bk-slots">
+            <small class="bk-label bk-slots-title">3. Votre heure</small>
+            <button type="button" class="slot" data-slot="08:30">08:30</button>
+            <button type="button" class="slot" data-slot="10:00">10:00</button>
+            <button type="button" class="slot" data-slot="14:00">14:00</button>
+            <button type="button" class="slot" data-slot="16:30">16:30</button>
+            <button type="button" class="slot" data-slot="18:00">18:00</button>
+          </div>
+        </div>
+
+        <button type="submit" class="bk-confirm" disabled>Choisissez votre projet</button>
+
+        <div class="bk-done" aria-live="polite">
+          <svg viewBox="0 0 52 52" class="bk-check"><circle cx="26" cy="26" r="24"/><path d="m15 27 7 7 15-16"/></svg>
+          <b>Visite réservée !</b>
+          <small class="bk-done-txt"></small>
+          <div class="bk-done-host"><img src="img/face-karim.webp" alt="" width="32" height="32">Karim vous appelle la veille pour confirmer.</div>
+          <button type="button" class="bk-again">Modifier</button>
+        </div>
+
+        <svg class="bk-cursor" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.5v17.2l4.6-4.4 3 6.7 3.1-1.4-3-6.6 6.4-.3L4 2.5Z"/></svg>
+        <span class="bk-ripple" aria-hidden="true"></span>
+      </form>
+      <div class="booking-chip" aria-hidden="true"><svg><use href="#i-cal"/></svg>Ajouté à votre agenda</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 4. AVANT / APRÈS ============================== -->
+<section class="section" id="realisations">
+  <div class="container">
+    <div class="section-head row-head">
+      <div>
+        <span class="label reveal">Avant / Après</span>
+        <h2 class="h-lg split" data-split>Glissez. Comparez. Imaginez-le chez vous.</h2>
+      </div>
+      <div class="tabs reveal" role="tablist" aria-label="Choisir un métier">
+        <button type="button" role="tab" class="tab is-active" data-case="0"><svg><use href="#i-drop"/></svg>Plombier</button>
+        <button type="button" role="tab" class="tab" data-case="1"><svg><use href="#i-bolt"/></svg>Électricien</button>
+        <button type="button" role="tab" class="tab" data-case="2"><svg><use href="#i-roller"/></svg>Rénovateur</button>
+        <button type="button" role="tab" class="tab" data-case="3"><svg><use href="#i-leaf"/></svg>Paysagiste</button>
+        <span class="tab-ink" aria-hidden="true"></span>
+      </div>
+    </div>
+
+    <div class="case-grid">
+      <div class="case-stage reveal-scale">
+        <div class="ba ba-case tilt" data-tilt="3" data-ba tabindex="0" role="slider" aria-label="Comparer avant et après" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+          <img class="ba-after" src="img/ba-plomb-apres.webp" alt="" loading="lazy" width="1600" height="1000">
+          <img class="ba-before" src="img/ba-plomb-avant.webp" alt="" loading="lazy" width="1600" height="1000">
+          <span class="ba-tag ba-tag-before">Avant</span>
+          <span class="ba-tag ba-tag-after">Après</span>
+          <div class="ba-handle"><span class="ba-knob"><svg width="20" height="20"><use href="#i-drag"/></svg></span></div>
+          <span class="ba-hint">Glissez pour comparer</span>
+        </div>
+      </div>
+
+      <aside class="case-info reveal" style="--d:150ms" aria-live="polite">
+        <span class="case-kicker"></span>
+        <h3 class="case-title"></h3>
+        <dl class="case-facts">
+          <div><dt>Durée</dt><dd class="case-dur"></dd></div>
+          <div><dt>Budget</dt><dd class="case-budget"></dd></div>
+        </dl>
+        <ul class="case-list"></ul>
+        <div class="case-plus"><svg><use href="#i-home-up"/></svg><span></span></div>
+        <div class="case-who">
+          <img src="" alt="" width="48" height="48">
+          <div><b></b><small></small></div>
+        </div>
+        <a href="#devis" class="btn btn-primary magnetic">Le même chez moi <svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 5. PLUS-VALUE (dark) ============================== -->
+<section class="section section-dark" id="valeur">
+  <div class="aurora" aria-hidden="true"></div>
+  <div class="container">
+    <div class="section-head">
+      <span class="label reveal">La plus-value</span>
+      <h2 class="h-lg split" data-split>Rénover, ce n'est pas dépenser. C'est investir dans votre maison.</h2>
+      <p class="lead reveal" style="--d:150ms">Une salle de bain refaite, une électricité aux normes, une cuisine ouverte, un jardin soigné : ce sont les premières choses qu'un acheteur regarde, et celles que vous vivez tous les jours.</p>
+    </div>
+
+    <div class="stats">
+      <div class="stat reveal"><div class="stat-num"><span data-count="1200">0</span><sup>+</sup></div><p>chantiers livrés, du petit dépannage à la maison complète</p></div>
+      <div class="stat reveal" style="--d:100ms"><div class="stat-num"><span data-count="48">0</span><sup>h</sup></div><p>pour recevoir votre devis détaillé après la visite</p></div>
+      <div class="stat reveal" style="--d:200ms"><div class="stat-num"><span data-count="98">0</span><sup>%</sup></div><p>de nos clients nous recommandent à leurs proches</p></div>
+      <div class="stat reveal" style="--d:300ms"><div class="stat-num"><span data-count="10">0</span><sup>ans</sup></div><p>de garantie décennale sur nos ouvrages</p></div>
+    </div>
+
+    <div class="values">
+      <article class="value tilt reveal" data-tilt="5">
+        <span class="value-ico"><svg><use href="#i-euro"/></svg></span>
+        <h3>Prix ferme, pour de vrai</h3>
+        <p>Le montant signé est le montant payé. Pas de « on a découvert un problème » en fin de chantier.</p>
+      </article>
+      <article class="value tilt reveal" data-tilt="5" style="--d:100ms">
+        <span class="value-ico"><svg><use href="#i-broom"/></svg></span>
+        <h3>Une maison respectée</h3>
+        <p>Sols protégés, poussière confinée, chantier nettoyé chaque soir. Vous continuez à vivre chez vous.</p>
+      </article>
+      <article class="value tilt reveal" data-tilt="5" style="--d:200ms">
+        <span class="value-ico"><svg><use href="#i-cal"/></svg></span>
+        <h3>Des délais tenus</h3>
+        <p>Un planning écrit, des photos d'avancement chaque semaine, un seul numéro à appeler.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 6. MÉTHODE (dark) ============================== -->
 <section class="section section-dark" id="methode">
   <div class="container">
     <div class="section-head">
       <span class="label reveal">Méthode</span>
-      <h2 class="h-lg split" data-split>Du plan à la livraison, en quatre temps.</h2>
+      <h2 class="h-lg split" data-split>De la première visite aux clés, en quatre étapes.</h2>
     </div>
-
-    <div class="process">
-      <div class="process-visual tilt" data-tilt="6" aria-hidden="true">
-        <div class="pv-index"><b class="pv-current">01</b> / 04</div>
-
-        <div class="pv-layer is-active" data-layer="0">
-          <svg viewBox="0 0 300 300" fill="none" stroke="#533afd" stroke-width="1.4" class="draw-on">
-            <rect x="40" y="40" width="220" height="220" style="--i:0"/>
-            <path d="M40 120h120v140M160 40v80M200 120h60M200 120v60h60" style="--i:1"/>
-            <path d="M60 140h80v100H60z" stroke="#7389ff" style="--i:2"/>
-            <path d="M175 60h70M175 75h50M175 90h60" stroke="#839bc8" style="--i:3"/>
-            <circle cx="100" cy="80" r="18" stroke="#061b31" style="--i:4"/>
-          </svg>
-        </div>
-        <div class="pv-layer" data-layer="1">
-          <svg viewBox="0 0 300 300" fill="none" stroke="#533afd" stroke-width="1.4" class="draw-on">
-            <path d="M150 40 260 100v100l-110 60-110-60V100z" style="--i:0"/>
-            <path d="M40 100l110 60 110-60M150 160v100" style="--i:1"/>
-            <path d="M95 130v100M205 130v100" stroke="#7389ff" style="--i:2"/>
-            <path d="M40 150l110 60 110-60" stroke="#839bc8" style="--i:3"/>
-          </svg>
-        </div>
-        <div class="pv-layer" data-layer="2">
-          <svg viewBox="0 0 300 300" fill="none" stroke="#533afd" stroke-width="1.4" class="draw-on">
-            <path d="M30 250h240" stroke="#061b31" style="--i:0"/>
-            <rect x="50" y="170" width="30" height="80" style="--i:1"/>
-            <rect x="95" y="130" width="30" height="120" style="--i:2"/>
-            <rect x="140" y="150" width="30" height="100" style="--i:3"/>
-            <rect x="185" y="90" width="30" height="160" style="--i:4"/>
-            <rect x="230" y="60" width="30" height="190" stroke="#7389ff" style="--i:5"/>
-            <polyline points="65,150 110,110 155,125 200,70 245,40" stroke="#061b31" style="--i:6"/>
-          </svg>
-        </div>
-        <div class="pv-layer" data-layer="3">
-          <svg viewBox="0 0 300 300" fill="none" stroke="#533afd" stroke-width="1.4" class="draw-on">
-            <circle cx="150" cy="150" r="100" style="--i:0"/>
-            <circle cx="150" cy="150" r="66" stroke="#7389ff" style="--i:1"/>
-            <circle cx="150" cy="150" r="32" stroke="#839bc8" style="--i:2"/>
-            <path d="m118 152 22 22 44-50" stroke="#061b31" stroke-width="2" style="--i:3"/>
-          </svg>
-        </div>
-      </div>
-
-      <div class="steps">
-        <div class="step is-active" data-step="0">
-          <span class="step-num">01</span>
-          <h3>Connecter vos données</h3>
-          <p>Plans, maquettes BIM, DCE, ERP, photos de chantier : notre IA ingère vos sources existantes, sans double saisie.</p>
-          <ul>
-            <li><svg><use href="#i-check"/></svg>Connecteurs Revit, Archicad, Excel, SAP</li>
-            <li><svg><use href="#i-check"/></svg>Mise en route en moins de 10 jours</li>
-          </ul>
-        </div>
-        <div class="step" data-step="1">
-          <span class="step-num">02</span>
-          <h3>Modéliser le chantier</h3>
-          <p>Un jumeau numérique vivant est généré, enrichi à chaque relevé terrain et à chaque passage de drone.</p>
-          <ul>
-            <li><svg><use href="#i-check"/></svg>Comparaison maquette / réel au centimètre</li>
-            <li><svg><use href="#i-check"/></svg>Historique visuel daté et opposable</li>
-          </ul>
-        </div>
-        <div class="step" data-step="2">
-          <span class="step-num">03</span>
-          <h3>Anticiper les dérives</h3>
-          <p>Nos modèles prédictifs détectent retards, surcoûts et risques sécurité plusieurs semaines à l'avance.</p>
-          <ul>
-            <li><svg><use href="#i-check"/></svg>Alertes priorisées par impact financier</li>
-            <li><svg><use href="#i-check"/></svg>Scénarios de rattrapage chiffrés</li>
-          </ul>
-        </div>
-        <div class="step" data-step="3">
-          <span class="step-num">04</span>
-          <h3>Livrer sereinement</h3>
-          <p>Réserves, DOE et réception : l'IA prépare les livrables et trace chaque décision jusqu'à la remise des clés.</p>
-          <ul>
-            <li><svg><use href="#i-check"/></svg>DOE généré automatiquement</li>
-            <li><svg><use href="#i-check"/></svg>Levée des réserves suivie en temps réel</li>
-          </ul>
-        </div>
-      </div>
-    </div>
+    <ol class="timeline" data-timeline>
+      <li class="tl-line" aria-hidden="true"><i></i></li>
+      <li class="tl-step reveal"><span class="tl-num">01</span><h3>Visite & écoute</h3><p>On vient chez vous, on mesure, on comprend vos envies et votre budget.</p><small>Gratuit · 45 min</small></li>
+      <li class="tl-step reveal" style="--d:120ms"><span class="tl-num">02</span><h3>Devis clair et ferme</h3><p>Chaque poste détaillé, chaque matériau choisi avec vous, un prix qui ne bouge plus.</p><small>Sous 48 h</small></li>
+      <li class="tl-step reveal" style="--d:240ms"><span class="tl-num">03</span><h3>Chantier soigné</h3><p>Nos artisans interviennent dans l'ordre, maison protégée, photos chaque semaine.</p><small>Délais écrits</small></li>
+      <li class="tl-step reveal" style="--d:360ms"><span class="tl-num">04</span><h3>Réception & garantie</h3><p>On fait le tour ensemble, on lève chaque réserve, vous profitez.</p><small>Garantie décennale</small></li>
+    </ol>
   </div>
 </section>
 
-<!-- ============================== BLUEPRINT ============================== -->
-<section class="section blueprint-section" id="jumeau">
-  <div class="container blueprint-grid">
-    <div>
-      <span class="label reveal">Jumeau numérique</span>
-      <h2 class="h-lg split" data-split>Votre ouvrage, dessiné en temps réel par l'IA.</h2>
-      <p class="lead reveal" style="--d:200ms">Faites défiler : le modèle se construit sous vos yeux, comme sur le terrain — niveau par niveau, contrôlé à chaque étape.</p>
-      <div class="bp-list">
-        <div class="bp-item reveal" style="--d:0ms"><span>Précision géométrique</span><b>± 1,5 cm</b></div>
-        <div class="bp-item reveal" style="--d:80ms"><span>Fréquence de mise à jour</span><b>Quotidienne</b></div>
-        <div class="bp-item reveal" style="--d:160ms"><span>Formats</span><b>IFC · RVT · DWG · PDF</b></div>
-      </div>
-    </div>
-
-    <div class="blueprint reveal-scale" data-blueprint>
-      <svg viewBox="0 0 500 400" aria-hidden="true">
-        <g class="bp-draw">
-          <path class="bp bp-strong" d="M40 360h420"/>
-          <path class="bp" d="M90 360V120h220v240"/>
-          <path class="bp" d="M90 300h220M90 240h220M90 180h220"/>
-          <path class="bp" d="M145 120v240M200 120v240M255 120v240"/>
-          <path class="bp" d="M310 360V200h110v160M310 280h110"/>
-          <path class="bp bp-strong" d="M90 120l110-60 110 60"/>
-          <path class="bp" d="M105 315h25v30h-25zM160 315h25v30h-25zM215 315h25v30h-25zM270 315h25v30h-25z"/>
-          <path class="bp" d="M105 255h25v30h-25zM160 255h25v30h-25zM215 255h25v30h-25zM270 255h25v30h-25z"/>
-          <path class="bp" d="M105 195h25v30h-25zM160 195h25v30h-25zM215 195h25v30h-25zM270 195h25v30h-25z"/>
-          <path class="bp" d="M105 135h25v30h-25zM270 135h25v30h-25z"/>
-          <path class="bp" d="M340 300h50v60h-50z"/>
-          <path class="bp bp-dim" d="M60 120v240M60 120h20M60 360h20M90 385h220M90 378v14M310 378v14"/>
-          <path class="bp bp-dim" d="M440 200v160"/>
-        </g>
-        <text x="30" y="245" transform="rotate(-90 30 245)">H = 18,40 m</text>
-        <text x="175" y="398">L = 32,00 m</text>
-        <text x="320" y="192">ANNEXE B</text>
-        <text x="318" y="132">R+4</text>
-      </svg>
-      <div class="bp-readout">Modélisation <b class="bp-pct">0</b> % · Niveau <b class="bp-lvl">RDC</b></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============================== HORIZONTAL USE-CASES ============================== -->
-<section class="hscroll" id="cas">
-  <div class="hscroll-sticky">
-    <div class="container" style="margin-bottom:48px">
-      <span class="label reveal">Cas d'usage</span>
-      <h2 class="h-lg split" data-split>Du logement collectif aux ouvrages d'art.</h2>
-    </div>
-    <div class="hscroll-track">
-      <article class="case tilt" data-tilt="7">
-        <div class="case-art" aria-hidden="true"><svg viewBox="0 0 400 500" fill="none" stroke="#d6d9fc" stroke-width="1"><path d="M60 460V180h120v280M180 460V100h140v360M60 220h120M60 260h120M60 300h120M60 340h120M180 140h140M180 180h140M180 220h140M180 260h140"/></svg></div>
-        <div class="case-top"><span>Logement collectif</span><span class="case-arrow"><svg><use href="#i-arrow"/></svg></span></div>
-        <div><div class="case-kpi">−27 %</div><h3>Délais de gros œuvre</h3><p>148 logements livrés 6 semaines en avance grâce au planning prédictif et au suivi drone hebdomadaire.</p></div>
-      </article>
-      <article class="case tilt" data-tilt="7">
-        <div class="case-art" aria-hidden="true"><svg viewBox="0 0 400 500" fill="none" stroke="#d6d9fc" stroke-width="1"><path d="M20 360c90-160 270-160 360 0M20 360h360M80 360v-70M140 360v-120M200 360v-135M260 360v-120M320 360v-70"/></svg></div>
-        <div class="case-top"><span>Ouvrage d'art</span><span class="case-arrow"><svg><use href="#i-arrow"/></svg></span></div>
-        <div><div class="case-kpi">0</div><h3>Accident grave</h3><p>Détection en continu des EPI et des zones de levage sur un viaduc de 420 m, 18 mois de travaux.</p></div>
-      </article>
-      <article class="case tilt" data-tilt="7">
-        <div class="case-art" aria-hidden="true"><svg viewBox="0 0 400 500" fill="none" stroke="#d6d9fc" stroke-width="1"><path d="M40 440h320M70 440V220l130-90 130 90v220M70 300h260M140 440v-80h120v80"/></svg></div>
-        <div class="case-top"><span>Équipement public</span><span class="case-arrow"><svg><use href="#i-arrow"/></svg></span></div>
-        <div><div class="case-kpi">−1,1 M€</div><h3>Sur le budget initial</h3><p>Métrés IA et optimisation des commandes béton sur un groupe scolaire de 9 000 m².</p></div>
-      </article>
-      <article class="case tilt" data-tilt="7">
-        <div class="case-art" aria-hidden="true"><svg viewBox="0 0 400 500" fill="none" stroke="#d6d9fc" stroke-width="1"><path d="M40 420h320M60 420V260h280v160M60 300h280M100 260V180h200v80M140 180V120h120v60"/></svg></div>
-        <div class="case-top"><span>Réhabilitation</span><span class="case-arrow"><svg><use href="#i-arrow"/></svg></span></div>
-        <div><div class="case-kpi">×3</div><h3>Vitesse de relevé existant</h3><p>Scan 3D et reconnaissance automatique des ouvrages sur un immeuble haussmannien en site occupé.</p></div>
-      </article>
-      <article class="case tilt" data-tilt="7">
-        <div class="case-art" aria-hidden="true"><svg viewBox="0 0 400 500" fill="none" stroke="#d6d9fc" stroke-width="1"><path d="M30 420h340M60 420V200h80v220M160 420V260h80v160M260 420V160h80v260M60 240h80M260 200h80M260 240h80"/></svg></div>
-        <div class="case-top"><span>Logistique & industrie</span><span class="case-arrow"><svg><use href="#i-arrow"/></svg></span></div>
-        <div><div class="case-kpi">98 %</div><h3>Conformité au premier contrôle</h3><p>Contrôle qualité automatisé des dallages et charpentes sur une plateforme de 40 000 m².</p></div>
-      </article>
-    </div>
-    <div class="hscroll-progress"><i></i></div>
-  </div>
-</section>
-
-<!-- ============================== QUOTE ============================== -->
-<section class="section section-dark quote-section" id="avis">
+<!-- ============================== 7. AVIS (dark) ============================== -->
+<section class="section section-dark avis" id="avis">
   <div class="quote-orb" aria-hidden="true"></div>
   <div class="container">
     <span class="label reveal">Ils en parlent</span>
-    <div class="quote-mark" aria-hidden="true">“</div>
-    <blockquote class="quote" data-quote>
-      « Depuis que nous utilisons leur IA, nos conducteurs de travaux ont arrêté de courir après l'information. L'IA voit les <em class="hl">dérives</em> avant nous, et chaque réunion de chantier commence par des <em class="hl">décisions</em>, plus par des constats. »
-    </blockquote>
-    <div class="quote-author reveal">
-      <div class="avatar">CL</div>
-      <div><b>Claire Lemaire</b><small>Directrice travaux, Groupe Arcane</small></div>
+    <div class="feature-review">
+      <div class="fr-photo reveal-scale">
+        <img src="img/face-sophie.webp" alt="Sophie, cliente" width="360" height="360" loading="lazy">
+        <span class="fr-badge"><svg><use href="#i-drop"/></svg>Salle de bain</span>
+      </div>
+      <div>
+        <div class="stars stars-lg" aria-label="5 étoiles sur 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+        <blockquote class="quote" data-quote>
+          « On a cru qu'on allait vivre trois semaines dans la poussière. En réalité, la <em class="hl">salle de bain</em> a été livrée en avance, la maison était propre chaque soir, et l'agent immobilier nous a dit que c'était la <em class="hl">plus belle pièce</em> de la maison. »
+        </blockquote>
+        <div class="quote-author"><b>Sophie & Marc</b><small>Rénovation salle de bain complète</small></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="reviews" aria-label="Avis clients">
+    <div class="rv-row">
+      <div class="rv-track">
+        <article class="rv"><header><img src="img/face-thomas.webp" alt="" width="44" height="44" loading="lazy"><div><b>Thomas</b><small>Électricité · tableau neuf</small></div></header><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><p>Devis reçu en 2 jours, travaux en 3. Hugo nous a tout expliqué, aucune surprise sur la facture.</p></article>
+        <article class="rv"><header><img src="img/face-nathalie.webp" alt="" width="44" height="44" loading="lazy"><div><b>Nathalie</b><small>Rénovation · cuisine ouverte</small></div></header><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><p>On a abattu un mur et gagné une pièce de vie incroyable. Tous nos amis veulent le numéro.</p></article>
+        <article class="rv"><header><img src="img/face-monique.webp" alt="" width="44" height="44" loading="lazy"><div><b>Monique</b><small>Paysagisme · terrasse & jardin</small></div></header><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><p>Isabelle a transformé un terrain sans vie en jardin. On vit dehors d'avril à octobre.</p></article>
+        <article class="rv"><header><img src="img/face-julie.webp" alt="" width="44" height="44" loading="lazy"><div><b>Julie</b><small>Plomberie · douche à l'italienne</small></div></header><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><p>Ponctuels, souriants, et le chantier était plus propre que mon salon. Je recommande les yeux fermés.</p></article>
+      </div>
+      <div class="rv-track" aria-hidden="true">
+        <article class="rv"><header><img src="img/face-thomas.webp" alt="" width="44" height="44" loading="lazy"><div><b>Thomas</b><small>Électricité · tableau neuf</small></div></header><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><p>Devis reçu en 2 jours, travaux en 3. Hugo nous a tout expliqué, aucune surprise sur la facture.</p></article>
+        <article class="rv"><header><img src="img/face-nathalie.webp" alt="" width="44" height="44" loading="lazy"><div><b>Nathalie</b><small>Rénovation · cuisine ouverte</small></div></header><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><p>On a abattu un mur et gagné une pièce de vie incroyable. Tous nos amis veulent le numéro.</p></article>
+        <article class="rv"><header><img src="img/face-monique.webp" alt="" width="44" height="44" loading="lazy"><div><b>Monique</b><small>Paysagisme · terrasse & jardin</small></div></header><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><p>Isabelle a transformé un terrain sans vie en jardin. On vit dehors d'avril à octobre.</p></article>
+        <article class="rv"><header><img src="img/face-julie.webp" alt="" width="44" height="44" loading="lazy"><div><b>Julie</b><small>Plomberie · douche à l'italienne</small></div></header><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><p>Ponctuels, souriants, et le chantier était plus propre que mon salon. Je recommande les yeux fermés.</p></article>
+      </div>
+    </div>
+    <div class="rv-row rv-reverse">
+      <div class="rv-track">
+        <article class="rv"><header><img src="img/face-claire.webp" alt="" width="44" height="44" loading="lazy"><div><b>Claire</b><small>Rénovation · appartement complet</small></div></header><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><p>Acheté « à rafraîchir », revendu deux ans plus tard bien au-dessus du prix. La rénovation a tout changé.</p></article>
+        <article class="rv"><header><img src="img/face-mai.webp" alt="" width="44" height="44" loading="lazy"><div><b>Mai</b><small>Électricité · éclairage</small></div></header><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><p>Des spots, des ambiances, un salon méconnaissable le soir. Et enfin un tableau aux normes.</p></article>
+        <article class="rv"><header><img src="img/face-elodie.webp" alt="" width="44" height="44" loading="lazy"><div><b>Élodie</b><small>Plomberie · chauffe-eau</small></div></header><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><p>Panne un vendredi soir, Patrick était là le samedi matin. Ça n'a pas de prix.</p></article>
+      </div>
+      <div class="rv-track" aria-hidden="true">
+        <article class="rv"><header><img src="img/face-claire.webp" alt="" width="44" height="44" loading="lazy"><div><b>Claire</b><small>Rénovation · appartement complet</small></div></header><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><p>Acheté « à rafraîchir », revendu deux ans plus tard bien au-dessus du prix. La rénovation a tout changé.</p></article>
+        <article class="rv"><header><img src="img/face-mai.webp" alt="" width="44" height="44" loading="lazy"><div><b>Mai</b><small>Électricité · éclairage</small></div></header><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><p>Des spots, des ambiances, un salon méconnaissable le soir. Et enfin un tableau aux normes.</p></article>
+        <article class="rv"><header><img src="img/face-elodie.webp" alt="" width="44" height="44" loading="lazy"><div><b>Élodie</b><small>Plomberie · chauffe-eau</small></div></header><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><p>Panne un vendredi soir, Patrick était là le samedi matin. Ça n'a pas de prix.</p></article>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ============================== CTA ============================== -->
-<section class="container" id="contact">
-  <div class="cta reveal-scale">
-    <svg class="cta-lines" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1">
-      <path d="M0 320h1200M0 260h1200M0 200h1200M0 140h1200M0 80h1200" stroke-dasharray="2 6"/>
-    </svg>
-    <div class="cta-grid">
-      <div>
-        <span class="label is-visible" style="color:#d6d9fc">Prêt à démarrer ?</span>
-        <h2 class="h-lg split" data-split>Réservez 30 minutes avec un expert IA du BTP.</h2>
-        <p class="lead">Choisissez votre créneau : nous analysons ensemble votre prochain chantier et vous repartez avec un plan de pilote chiffré, en 10 jours.</p>
-        <ul class="cta-points">
-          <li><svg><use href="#i-check"/></svg>Sans engagement, 100 % en visio</li>
-          <li><svg><use href="#i-check"/></svg>Un ingénieur BTP + un data scientist</li>
-          <li><svg><use href="#i-check"/></svg>Diagnostic de vos données offert</li>
-        </ul>
-        <div class="btn-row">
-          <a href="#" class="btn btn-white magnetic">Réserver mon appel <svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></a>
-          <a href="#" class="btn btn-ghost-light magnetic">Nous écrire</a>
+<!-- ============================== 8. ÉQUIPE ============================== -->
+<section class="section" id="equipe">
+  <div class="container">
+    <div class="section-head">
+      <span class="label reveal">L'équipe</span>
+      <h2 class="h-lg split" data-split>Des artisans, pas des intermédiaires.</h2>
+      <p class="lead reveal" style="--d:150ms">Ce sont eux qui viennent chez vous. Passionnés, qualifiés, et fiers de chaque finition.</p>
+    </div>
+    <div class="team">
+      <article class="member reveal" style="--d:0ms">
+        <div class="member-in">
+          <div class="member-front"><img src="img/team-patrick.webp" alt="Patrick, maître plombier" width="600" height="768" loading="lazy"><div><b>Patrick</b><small>Maître plombier · 22 ans de métier</small></div></div>
+          <div class="member-back"><svg><use href="#i-drop"/></svg><p>« Une fuite bien réparée, c'est une fuite dont vous n'entendrez plus jamais parler. »</p><a href="#devis" class="text-link">Réserver avec Patrick <svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></a></div>
         </div>
-      </div>
-
-      <!-- Booking calendar illustration (auto-played by an animated cursor) -->
-      <div class="booking-scene" aria-label="Exemple de réservation d'un créneau d'appel">
-        <div class="booking-back" aria-hidden="true"></div>
-        <div class="booking" data-booking>
-          <div class="bk-head">
-            <div class="bk-avatar">IA</div>
-            <div><b>Appel découverte</b><small>30 min · Visio · Expert BTP</small></div>
-            <span class="bk-badge">Gratuit</span>
-          </div>
-          <div class="bk-body">
-            <div class="bk-cal">
-              <div class="bk-month"><span>Janvier 2027</span><span class="bk-nav"><svg width="12" height="12" style="transform:scaleX(-1)"><use href="#i-chev"/></svg><svg width="12" height="12"><use href="#i-chev"/></svg></span></div>
-              <div class="bk-week"><span>L</span><span>M</span><span>M</span><span>J</span><span>V</span><span>S</span><span>D</span></div>
-              <div class="bk-days">
-              <span class="cal-empty"></span>
-              <span class="cal-empty"></span>
-              <span class="cal-empty"></span>
-              <span class="cal-empty"></span>
-              <button type="button" class="cal-day is-off" data-day="1" disabled>1</button>
-              <button type="button" class="cal-day is-off" data-day="2" disabled>2</button>
-              <button type="button" class="cal-day is-off" data-day="3" disabled>3</button>
-              <button type="button" class="cal-day is-off" data-day="4" disabled>4</button>
-              <button type="button" class="cal-day is-off" data-day="5" disabled>5</button>
-              <button type="button" class="cal-day" data-day="6">6</button>
-              <button type="button" class="cal-day" data-day="7">7</button>
-              <button type="button" class="cal-day" data-day="8">8</button>
-              <button type="button" class="cal-day is-off" data-day="9" disabled>9</button>
-              <button type="button" class="cal-day is-off" data-day="10" disabled>10</button>
-              <button type="button" class="cal-day" data-day="11">11</button>
-              <button type="button" class="cal-day" data-day="12">12</button>
-              <button type="button" class="cal-day" data-day="13">13</button>
-              <button type="button" class="cal-day" data-day="14">14</button>
-              <button type="button" class="cal-day" data-day="15">15</button>
-              <button type="button" class="cal-day is-off" data-day="16" disabled>16</button>
-              <button type="button" class="cal-day is-off" data-day="17" disabled>17</button>
-              <button type="button" class="cal-day" data-day="18">18</button>
-              <button type="button" class="cal-day" data-day="19">19</button>
-              <button type="button" class="cal-day" data-day="20">20</button>
-              <button type="button" class="cal-day" data-day="21">21</button>
-              <button type="button" class="cal-day" data-day="22">22</button>
-              <button type="button" class="cal-day is-off" data-day="23" disabled>23</button>
-              <button type="button" class="cal-day is-off" data-day="24" disabled>24</button>
-              <button type="button" class="cal-day" data-day="25">25</button>
-              <button type="button" class="cal-day" data-day="26">26</button>
-              <button type="button" class="cal-day" data-day="27">27</button>
-              <button type="button" class="cal-day" data-day="28">28</button>
-              <button type="button" class="cal-day" data-day="29">29</button>
-              <button type="button" class="cal-day is-off" data-day="30" disabled>30</button>
-              <button type="button" class="cal-day is-off" data-day="31" disabled>31</button>
-              </div>
-            </div>
-            <div class="bk-slots">
-              <small class="bk-slots-title">Sélectionnez une date</small>
-              <button type="button" class="slot" data-slot="09:00">09:00</button>
-              <button type="button" class="slot" data-slot="10:30">10:30</button>
-              <button type="button" class="slot" data-slot="14:00">14:00</button>
-              <button type="button" class="slot" data-slot="15:30">15:30</button>
-              <button type="button" class="slot" data-slot="17:00">17:00</button>
-            </div>
-          </div>
-          <button type="button" class="bk-confirm" disabled>Confirmer le créneau</button>
-
-          <div class="bk-done" aria-live="polite">
-            <svg viewBox="0 0 52 52" class="bk-check"><circle cx="26" cy="26" r="24"/><path d="m15 27 7 7 15-16"/></svg>
-            <b>Rendez-vous confirmé</b>
-            <small class="bk-done-txt">Jeudi 14 janvier · 10:30</small>
-          </div>
-
-          <svg class="bk-cursor" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.5v17.2l4.6-4.4 3 6.7 3.1-1.4-3-6.6 6.4-.3L4 2.5Z"/></svg>
-          <span class="bk-ripple" aria-hidden="true"></span>
+      </article>
+      <article class="member reveal" style="--d:100ms">
+        <div class="member-in">
+          <div class="member-front"><img src="img/team-hugo.webp" alt="Hugo, électricien" width="600" height="768" loading="lazy"><div><b>Hugo</b><small>Électricien · spécialiste éclairage</small></div></div>
+          <div class="member-back"><svg><use href="#i-bolt"/></svg><p>« La lumière change une pièce plus que n'importe quel meuble. »</p><a href="#devis" class="text-link">Réserver avec Hugo <svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></a></div>
         </div>
-        <div class="booking-chip" aria-hidden="true"><svg><use href="#i-bolt"/></svg>Invitation envoyée dans votre agenda</div>
+      </article>
+      <article class="member reveal" style="--d:200ms">
+        <div class="member-in">
+          <div class="member-front"><img src="img/team-laurent.webp" alt="Laurent, rénovateur" width="600" height="768" loading="lazy"><div><b>Laurent</b><small>Rénovation intérieure · chef d'équipe</small></div></div>
+          <div class="member-back"><svg><use href="#i-roller"/></svg><p>« On rénove chaque maison comme si on allait y vivre. »</p><a href="#devis" class="text-link">Réserver avec Laurent <svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></a></div>
+        </div>
+      </article>
+      <article class="member reveal" style="--d:300ms">
+        <div class="member-in">
+          <div class="member-front"><img src="img/team-isabelle.webp" alt="Isabelle, paysagiste" width="600" height="768" loading="lazy"><div><b>Isabelle</b><small>Paysagiste · conception & plantation</small></div></div>
+          <div class="member-back"><svg><use href="#i-leaf"/></svg><p>« Un beau jardin, c'est la première pièce que l'on voit et la dernière que l'on quitte. »</p><a href="#devis" class="text-link">Réserver avec Isabelle <svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 9. FINAL CTA ============================== -->
+<section class="final" id="contact">
+  <div class="final-img" aria-hidden="true"><img src="img/cta.webp" alt="" loading="lazy" width="1800" height="1013"></div>
+  <div class="container final-in">
+    <span class="label is-visible">Votre projet commence ici</span>
+    <h2 class="display-md split" data-split>Et si votre maison devenait celle dont vous rêvez&nbsp;?</h2>
+    <p class="lead">Un café, un mètre ruban, et une heure pour imaginer la suite ensemble. C'est gratuit, et ça change tout.</p>
+    <div class="btn-row">
+      <a href="#devis" class="btn btn-white btn-lg magnetic">Réserver mon devis gratuit <svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></a>
+      <a href="#realisations" class="btn btn-ghost-light btn-lg magnetic">Revoir les avant / après</a>
+    </div>
+    <div class="trust trust-light">
+      <div class="faces">
+        <img src="img/face-karim.webp" alt="" width="44" height="44" loading="lazy">
+        <img src="img/face-patrick.webp" alt="" width="44" height="44" loading="lazy">
+        <img src="img/face-hugo.webp" alt="" width="44" height="44" loading="lazy">
+        <img src="img/face-laurent.webp" alt="" width="44" height="44" loading="lazy">
+        <img src="img/face-isabelle.webp" alt="" width="44" height="44" loading="lazy">
       </div>
+      <p><b>Toute l'équipe</b><br>est prête pour votre chantier</p>
     </div>
   </div>
 </section>
@@ -506,27 +507,24 @@
     <div class="footer-grid">
       <div>
         <a href="#" class="logo">
-          <svg class="logo-mark" viewBox="0 0 28 28" fill="none">
-            <rect class="lm-a" x="3" y="6" width="6" height="19" rx="1" fill="#533afd"/>
-            <rect class="lm-b" x="11" y="12" width="6" height="13" rx="1" fill="#7389ff"/>
-            <rect x="19" y="3" width="6" height="22" rx="1" fill="#061b31"/>
-          </svg>
-          Bâti<span class="logo-light">Construction</span>
+          <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="6" fill="#533afd"/><path class="lm-roof" d="M8 21 20 10l12 11" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path class="lm-bolt" d="M21.5 17 16 25h4.5l-1.5 6 6-8.5h-4.5l1-5.5Z" fill="#fff"/></svg>
+          <span class="logo-txt"><b>Le Rénovateur</b><i>de l'Extrême</i></span>
         </a>
-        <p class="muted" style="max-width:280px;font-size:14px;margin-top:16px">L'intelligence artificielle conçue avec et pour les professionnels du BTP.</p>
+        <p class="muted footer-pitch">Plomberie, électricité, rénovation intérieure et paysagisme. Un seul interlocuteur pour une maison qui prend de la valeur.</p>
       </div>
-      <div><h4>Plateforme</h4><ul><li><a href="#">Métrés IA</a></li><li><a href="#">Vision chantier</a></li><li><a href="#">Planning prédictif</a></li><li><a href="#">Sécurité</a></li></ul></div>
-      <div><h4>Solutions</h4><ul><li><a href="#">Entreprises générales</a></li><li><a href="#">Bureaux d'études</a></li><li><a href="#">Maîtres d'ouvrage</a></li><li><a href="#">Collectivités</a></li></ul></div>
-      <div><h4>Ressources</h4><ul><li><a href="#">Études de cas</a></li><li><a href="#">Blog</a></li><li><a href="#">Documentation</a></li><li><a href="#">Webinaires</a></li></ul></div>
-      <div><h4>Entreprise</h4><ul><li><a href="#">À propos</a></li><li><a href="#">Carrières</a></li><li><a href="#">Presse</a></li><li><a href="#">Contact</a></li></ul></div>
+      <div><h4>Métiers</h4><ul><li><a href="#metiers">Plomberie</a></li><li><a href="#metiers">Électricité</a></li><li><a href="#metiers">Rénovation intérieure</a></li><li><a href="#metiers">Paysagisme</a></li></ul></div>
+      <div><h4>Découvrir</h4><ul><li><a href="#realisations">Avant / Après</a></li><li><a href="#methode">Notre méthode</a></li><li><a href="#avis">Avis clients</a></li><li><a href="#equipe">L'équipe</a></li></ul></div>
+      <div><h4>Devis</h4><ul><li><a href="#devis">Réserver une visite</a></li><li><a href="#devis">Devis sous 48 h</a></li><li><a href="#valeur">Nos engagements</a></li></ul></div>
     </div>
-    <div class="footer-word" aria-hidden="true">Construire.</div>
+    <div class="footer-word" aria-hidden="true">l'Extrême.</div>
     <div class="footer-bottom">
-      <span>© 2026 Bâti Construction. Tous droits réservés.</span>
-      <span>Mentions légales · Confidentialité · Cookies</span>
+      <span>© 2026 Le Rénovateur de l'Extrême</span>
+      <span>Photos : Unsplash · Visages et avis de démonstration</span>
     </div>
   </div>
 </footer>
+
+<a href="#devis" class="sticky-cta">Réserver mon devis gratuit <svg class="chev" width="12" height="12"><use href="#i-chev"/></svg></a>
 
 <script src="script.js"></script>
 </body>
